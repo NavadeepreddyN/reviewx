@@ -1,0 +1,416 @@
+openapi: 3.0.3
+info:
+  title: ReviewX API
+  version: 1.0.0
+  description: Automated Code Review & Quality Intelligence Platform API
+paths:
+  /api/v1/auth/change-password/:
+    post:
+      operationId: auth_change_password_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/csrf/:
+    get:
+      operationId: auth_csrf_retrieve
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/login/:
+    post:
+      operationId: auth_login_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/logout/:
+    post:
+      operationId: auth_logout_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/me/:
+    get:
+      operationId: auth_me_retrieve
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    patch:
+      operationId: auth_me_partial_update
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/password-reset/confirm/:
+    post:
+      operationId: auth_password_reset_confirm_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/password-reset/request/:
+    post:
+      operationId: auth_password_reset_request_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/refresh/:
+    post:
+      operationId: auth_refresh_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/register/:
+    post:
+      operationId: auth_register_create
+      tags:
+      - auth
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/health/:
+    get:
+      operationId: health_retrieve
+      tags:
+      - health
+      security:
+      - cookieJWTAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/invitations/accept/:
+    post:
+      operationId: invitations_accept_create
+      tags:
+      - invitations
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/:
+    get:
+      operationId: orgs_retrieve
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    post:
+      operationId: orgs_create
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/:
+    get:
+      operationId: orgs_retrieve_2
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    patch:
+      operationId: orgs_partial_update
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    delete:
+      operationId: orgs_destroy
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/orgs/{org_slug}/audit-events/:
+    get:
+      operationId: orgs_audit_events_retrieve
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/invitations/:
+    get:
+      operationId: orgs_invitations_retrieve
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    post:
+      operationId: orgs_invitations_create
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/invitations/{invite_id}/:
+    delete:
+      operationId: orgs_invitations_destroy
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: invite_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/orgs/{org_slug}/members/:
+    get:
+      operationId: orgs_members_retrieve
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/members/{member_id}/:
+    patch:
+      operationId: orgs_members_partial_update
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: member_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+    delete:
+      operationId: orgs_members_destroy
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: member_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/orgs/{org_slug}/notifications/:
+    get:
+      operationId: orgs_notifications_retrieve
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/notifications/{notif_id}/read/:
+    post:
+      operationId: orgs_notifications_read_create
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: notif_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/notifications/read-all/:
+    post:
+      operationId: orgs_notifications_read_all_create
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/orgs/{org_slug}/notifications/unread-count/:
+    get:
+      operationId: orgs_notifications_unread_count_retrieve
+      description: Reusable mixin for strict multi-tenant organization isolation.
+      parameters:
+      - in: path
+        name: org_slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - orgs
+      security:
+      - cookieJWTAuth: []
+      responses:
+        '200':
+          description: No response body
+components:
+  securitySchemes:
+    cookieJWTAuth:
+      type: apiKey
+      in: cookie
+      name: rx_access_token

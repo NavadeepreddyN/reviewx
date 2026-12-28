@@ -1,0 +1,88 @@
+/* ReviewX Centralized Design Tokens — Obsidian, Burnished Gold & Warm Ivory */
+:root {
+  /* Core Palette (Matched to ReviewX Gold Geometric Emblem) */
+  --rx-white: #ffffff;
+  --rx-bg: #faf9f6;
+  --rx-surface: #ffffff;
+  --rx-surface-muted: #f4f2ec;
+  --rx-surface-hover: #faf8f3;
+
+  /* Text (Warm Obsidian Charcoal) */
+  --rx-text: #181612;
+  --rx-text-secondary: #5c564c;
+  --rx-text-muted: #736b5e;
+
+  /* Brand & Accent (Burnished Antique Gold — WCAG AA+ on white) */
+  --rx-accent: #a67c00;
+  --rx-accent-hover: #8a6500;
+  --rx-accent-bright: #d4a017;
+  --rx-accent-soft: #fbf6e6;
+  --rx-accent-border: #e6d399;
+
+  /* Semantic Aliases */
+  --rx-navy: #181612;
+  --rx-navy-hover: #2c2821;
+  --rx-indigo: #a67c00;
+  --rx-indigo-soft: #fbf6e6;
+  --rx-indigo-border: #e6d399;
+  --rx-teal: #0f766e;
+  --rx-teal-soft: #f0fdfa;
+  --rx-teal-border: #99f6e4;
+
+  /* Borders (Warm Stone Hairlines) */
+  --rx-border: #e7e3d8;
+  --rx-border-strong: #d4cec0;
+
+  /* Semantic Severities & Status (sparingly & consistently) */
+  --rx-critical: #b42318;
+  --rx-critical-bg: #fef3f2;
+  --rx-critical-border: #fecdca;
+
+  --rx-high: #b54708;
+  --rx-high-bg: #fff7ed;
+  --rx-high-border: #fed7aa;
+
+  --rx-medium: #9a6700;
+  --rx-medium-bg: #fbf6e6;
+  --rx-medium-border: #e6d399;
+
+  --rx-low: #1d4ed8;
+  --rx-low-bg: #eff6ff;
+  --rx-low-border: #bfdbfe;
+
+  --rx-success: #067647;
+  --rx-success-bg: #ecfdf3;
+  --rx-success-border: #abefc6;
+
+  /* Typography */
+  --rx-font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --rx-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing */
+  --rx-space-1: 4px;
+  --rx-space-2: 8px;
+  --rx-space-3: 12px;
+  --rx-space-4: 16px;
+  --rx-space-5: 20px;
+  --rx-space-6: 24px;
+  --rx-space-8: 32px;
+  --rx-space-10: 40px;
+
+  /* Radii */
+  --rx-radius-sm: 4px;
+  --rx-radius-md: 6px;
+  --rx-radius-lg: 8px;
+  --rx-radius-xl: 10px;
+
+  /* Elevation (strictly restrained warm obsidian shadow) */
+  --rx-shadow-sm: 0 1px 2px rgba(24, 22, 18, 0.05);
+  --rx-shadow-menu: 0 8px 24px rgba(24, 22, 18, 0.09), 0 1px 3px rgba(24, 22, 18, 0.04);
+
+  /* Shell dimensions */
+  --rx-sidebar-width: 244px;
+  --rx-topbar-height: 60px;
+  --rx-content-max: 1360px;
+
+  /* Transitions */
+  --rx-transition-fast: 140ms ease;
+}

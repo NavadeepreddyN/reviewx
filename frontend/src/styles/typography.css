@@ -1,0 +1,57 @@
+.rx-h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  color: var(--rx-text);
+}
+
+.rx-eyebrow {
+  margin: 0 0 4px;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--rx-accent);
+}
+
+.rx-h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--rx-text);
+}
+
+.rx-h3 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--rx-text);
+}
+
+.rx-subtitle {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: var(--rx-text-secondary);
+}
+
+.rx-muted {
+  color: var(--rx-text-muted);
+  font-size: 12.5px;
+}
+
+.rx-mono {
+  font-family: var(--rx-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.rx-tabular {
+  font-variant-numeric: tabular-nums;
+}
