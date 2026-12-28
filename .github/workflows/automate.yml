@@ -12,6 +12,7 @@ permissions:
 env:
   PYTHON_VERSION: "3.11"
   NODE_VERSION: "22"
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
 
 jobs:
   backend-tests:
@@ -119,8 +120,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Create temporary CI .env from example
-        run: cp backend/.env.example backend/.env
+      - name: Create temporary CI .env
+        run: |
+          if [ -f backend/.env.example ]; then
+            cp backend/.env.example backend/.env
+          else
+            printf 'POSTGRES_DB=reviewx\nPOSTGRES_USER=postgres\nPOSTGRES_PASSWORD=ci_test_password_only\nDJANGO_SECRET_KEY=ci-only-non-production-secret\n' > backend/.env
+          fi
 
       - name: Validate docker-compose.yml
         run: docker compose config --quiet
